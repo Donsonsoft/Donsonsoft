@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @Donsonsoft
 - 👀 I’m interested in web design, cryptography, security, various operating systems (especially Debian based Linux distributions) and freedom in the IT world
-- 🌱 I’m currently learning C
+- 🌱 I’m currently learning something interesting
 - 🌐 Web: techknow.sk
 
 <!---
